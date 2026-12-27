@@ -121,8 +121,8 @@
       <li><strong>Playback &amp; App Preferences:</strong> Favorites, watch history, resume playback positions, search history, scheduled EPG broadcast reminders, offline VOD files saved in app-specific storage, and UI/player settings.</li>
     </ul>
 
-    <h3>2.2. Automatically Processed Stability &amp; Diagnostic Telemetry</h3>
-    <p>In production (Release) builds, Google Firebase services are used strictly for crash reporting and app stability diagnostics:</p>
+    <h3>2.2. Stability &amp; Diagnostic Data (Optional, Off by Default)</h3>
+    <p>This data is collected only if you turn on <strong>Settings → Diagnostics and crash reports</strong>. The option is off by default and you can turn it off again at any time; while it is off, no crash reports or usage statistics are sent to Firebase. While it is on, Google Firebase services are used strictly for crash reporting and app stability diagnostics:</p>
     <ul>
       <li><strong>Firebase Crashlytics:</strong> Processes crash stack traces, exception types, device manufacturer/model, Android OS version, API level, free/total RAM metrics, and a Crashlytics Installation UUID when a crash or critical error occurs.</li>
       <li><strong>Firebase Analytics:</strong> Processes screen transitions and basic non-content feature interactions (such as entering Picture-in-Picture mode or voice search query character length) associated with a Firebase App Instance ID.</li>
