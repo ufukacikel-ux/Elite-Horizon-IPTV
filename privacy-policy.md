@@ -22,9 +22,9 @@ Elite Horizon IPTV **does not provide, host, distribute, or sell any TV channels
 - **Profiles & Parental Controls:** User profiles, Kids Mode preferences, daily screen-time limits, and versioned `PBKDF2-HMAC-SHA256` PIN hashes with cryptographic salts. Plaintext PINs are never stored.
 - **Playback & App Preferences:** Favorites, watch history, resume playback positions, search history, scheduled EPG broadcast reminders, offline VOD files saved in app-specific storage, and UI/player settings.
 
-### 2.2. Automatically Processed Stability & Diagnostic Telemetry
+### 2.2. Stability & Diagnostic Data (Optional, Off by Default)
 
-In production (Release) builds, Google Firebase services are used strictly for crash reporting and app stability diagnostics:
+This data is collected only if you turn on **Settings → Diagnostics and crash reports**. The option is off by default and you can turn it off again at any time; while it is off, no crash reports or usage statistics are sent to Firebase. While it is on, Google Firebase services are used strictly for crash reporting and app stability diagnostics:
 - **Firebase Crashlytics:** Processes crash stack traces, exception types, device manufacturer/model, Android OS version, API level, free/total RAM metrics, and a Crashlytics Installation UUID when a crash or critical error occurs.
 - **Firebase Analytics:** Processes screen transitions and basic non-content feature interactions (such as entering Picture-in-Picture mode or voice search query character length) associated with a Firebase App Instance ID.
 - **No Advertising ID:** The app displays no ads. In Google Play builds, `AD_ID` and `ACCESS_ADSERVICES_*` permissions are removed from the merged AndroidManifest.

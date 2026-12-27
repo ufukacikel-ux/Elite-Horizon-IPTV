@@ -22,9 +22,9 @@ Uygulama **hiçbir TV kanalı, film, dizi, medya yayını veya içerik aboneliğ
 - **Profiller ve Ebeveyn Kontrolü:** Kullanıcı profilleri, Çocuk Modu ayarları, günlük ekran süresi sınırları ve sürümlemeli `PBKDF2-HMAC-SHA256` ile özetlenmiş (hash + salt) PIN verileri. PIN kodları asla düz metin saklanmaz.
 - **Kullanım ve Tercih Verileri:** Favoriler, izleme geçmişi, kaldığın yerden devam konumları, arama geçmişi, EPG yayın hatırlatmaları, uygulama özel dizinine indirilen çevrimdışı VOD dosyaları ve oynatıcı ayarları.
 
-### 2.2. Otomatik İşlenen Kararlılık ve Tanılama Verileri
+### 2.2. Kararlılık ve Tanılama Verileri (İsteğe Bağlı, Varsayılan Olarak Kapalı)
 
-Üretim (Release) sürümünde yalnızca uygulama çökmelerini gidermek ve kararlılığı izlemek amacıyla Google Firebase servisleri kullanılır:
+Bu veriler yalnızca siz **Ayarlar → Tanılama ve hata raporları** seçeneğini açarsanız toplanır. Seçenek varsayılan olarak kapalıdır, istediğiniz an tekrar kapatabilirsiniz; kapalıyken Firebase'e çökme raporu veya kullanım istatistiği gönderilmez. Açıkken, uygulama çökmelerini gidermek ve kararlılığı izlemek amacıyla Google Firebase servisleri kullanılır:
 - **Firebase Crashlytics:** Uygulama çökmeleri ve kritik hatalarda yığın izi (stack trace), cihaz üreticisi/modeli, Android sürümü, API seviyesi, boş/toplam RAM miktarı ve Crashlytics Kurulum UUID'si işlenir.
 - **Firebase Analytics:** Ekran geçişleri ve içerik barındırmayan temel etkileşim olayları (ör. PiP moduna geçiş, sesli arama sorgu karakter uzunluğu) Firebase Uygulama Örneği Kimliği (App Instance ID) ile işlenir.
 - **Reklam Kimliği Kullanılmaması:** Uygulama reklam içermez. Google Play dağıtımında `AD_ID` ve `ACCESS_ADSERVICES_*` izinleri manifestten kaldırılmıştır.
