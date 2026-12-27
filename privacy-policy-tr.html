@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex,follow">
+  <title>Gizlilik Politikası — Elite Horizon IPTV</title>
+  <style>
+    :root {
+      --bg: #070d18;
+      --card: #101827;
+      --border: #1e3352;
+      --accent: #00e5ff;
+      --text: #eef4ff;
+      --muted: #9db4d0;
+      --warn-bg: #2b1d0e;
+      --warn-border: #f5a623;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      padding: 32px 16px 64px;
+    }
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 32px;
+    }
+    .lang-switch {
+      display: flex;
+      justify-content: flex-end;
+      gap: 12px;
+      margin-bottom: 16px;
+      font-size: 0.9rem;
+    }
+    .lang-switch a {
+      color: var(--accent);
+      text-decoration: none;
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      border-radius: 999px;
+    }
+    h1 { font-size: 1.9rem; margin-top: 0; color: #ffffff; }
+    h2 {
+      font-size: 1.28rem;
+      margin-top: 30px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+      color: var(--accent);
+    }
+    h3 { font-size: 1.05rem; margin-top: 20px; color: #ffffff; }
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    code {
+      background: rgba(0, 229, 255, 0.1);
+      color: var(--accent);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      margin: 20px 0;
+      font-size: 0.93rem;
+    }
+    @media print {
+      body { background: #fff; color: #111; padding: 0; }
+      .container { border: none; background: #fff; padding: 0; }
+      h1, h2, h3, strong { color: #000; }
+      p, li { color: #222; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <nav class="lang-switch" aria-label="Dil Seçimi">
+      <a href="privacy-policy-tr.html"><strong>Türkçe</strong></a>
+      <a href="privacy-policy-en.html">English</a>
+    </nav>
+
+    <h1>Gizlilik Politikası — Elite Horizon IPTV</h1>
+
+    <section class="meta-grid" aria-label="Belge Bilgileri">
+      <div><strong>Uygulama:</strong> Elite Horizon IPTV (<code>com.aistudio.elitehorizon.iptvkzm</code>)</div>
+      <div><strong>Sürüm Kapsamı:</strong> v52.0 ve sonrası</div>
+      <div><strong>Veri Sorumlusu / Geliştirici:</strong> Horizon Desing Software</div>
+      <div><strong>İletişim E-postası:</strong> ufukacikel@gmail.com</div>
+      <div><strong>Yürürlük / Son Güncelleme:</strong> 27 Aralık 2026</div>
+    </section>
+
+    <h2>1. Kapsam ve Kendi İçeriğini Getir (BYO) Modeli</h2>
+    <p>
+      <strong>Elite Horizon IPTV</strong>, kullanıcıların yasal erişim hakkına sahip oldukları kendi IPTV çalma listelerini
+      (<strong>Xtream Codes API</strong>, <strong>M3U / M3U8</strong> ve <strong>Stalker Portal</strong>) Android telefon, tablet,
+      Android TV ve Android Auto (yalnızca ses) cihazlarında oynatmalarını sağlayan bir medya oynatıcı uygulamasıdır.
+    </p>
+    <p>
+      Uygulama <strong>hiçbir TV kanalı, film, dizi, medya yayını veya içerik aboneliği sağlamaz, barındırmaz ve satmaz</strong>.
+      Kullanıcının eklediği çalma listeleri ve yayın kimlik bilgileri medya kataloğu olarak geliştirici sunucularına aktarılmaz.
+    </p>
+
+    <h2>2. İşlenen Veriler ve Kaynakları</h2>
+
+    <h3>2.1. Varsayılan Olarak Cihazda Yerel Saklanan Veriler</h3>
+    <ul>
+      <li><strong>IPTV Sağlayıcı Bilgileri:</strong> Kullanıcının eklediği sunucu adresleri, Xtream kullanıcı adı/parolası, Stalker MAC adresi ve erişim belirteçleri (cihaz üzerinde Android Keystore AES-256-GCM ile şifrelenir).</li>
+      <li><strong>Profiller ve Ebeveyn Kontrolü:</strong> Kullanıcı profilleri, Çocuk Modu ayarları, günlük ekran süresi sınırları ve sürümlemeli <code>PBKDF2-HMAC-SHA256</code> ile özetlenmiş (hash + salt) PIN verileri. PIN kodları asla düz metin saklanmaz.</li>
+      <li><strong>Kullanım ve Tercih Verileri:</strong> Favoriler, izleme geçmişi, kaldığın yerden devam konumları, arama geçmişi, EPG yayın hatırlatmaları, uygulama özel dizinine indirilen çevrimdışı VOD dosyaları ve oynatıcı ayarları.</li>
+    </ul>
+
+    <h3>2.2. Otomatik İşlenen Kararlılık ve Tanılama Verileri</h3>
+    <p>Üretim (Release) sürümünde yalnızca uygulama çökmelerini gidermek ve kararlılığı izlemek amacıyla Google Firebase servisleri kullanılır:</p>
+    <ul>
+      <li><strong>Firebase Crashlytics:</strong> Uygulama çökmeleri ve kritik hatalarda yığın izi (stack trace), cihaz üreticisi/modeli, Android sürümü, API seviyesi, boş/toplam RAM miktarı ve Crashlytics Kurulum UUID'si işlenir.</li>
+      <li><strong>Firebase Analytics:</strong> Ekran geçişleri ve içerik barındırmayan temel etkileşim olayları (ör. PiP moduna geçiş, sesli arama sorgu karakter uzunluğu) Firebase Uygulama Örneği Kimliği (App Instance ID) ile işlenir.</li>
+      <li><strong>Reklam Kimliği Kullanılmaması:</strong> Uygulama reklam içermez. Google Play dağıtımında <code>AD_ID</code> ve <code>ACCESS_ADSERVICES_*</code> izinleri manifestten kaldırılmıştır.</li>
+    </ul>
+
+    <h3>2.3. İsteğe Bağlı Özellikler ve Kullanıcı Bağlantılı Üçüncü Taraflar</h3>
+    <ul>
+      <li><strong>Kullanıcının IPTV Sağlayıcıları:</strong> Yayın, katalog ve EPG istekleri doğrudan cihazınız ile tanımladığınız IPTV sunucusu arasında gerçekleşir.</li>
+      <li><strong>Google Drive Bulut Eşitleme (Tamamen İsteğe Bağlı):</strong> Kullanıcı kendi isteğiyle Google hesabını bağlarsa, yalnızca en dar <code>https://www.googleapis.com/auth/drive.appdata</code> OAuth 2.0 kapsamı kullanılarak uygulama yedekleri doğrudan kullanıcının <strong>kendi özel Google Drive <code>appDataFolder</code></strong> alanına kaydedilir. Kişisel Google Drive belgelerinize erişilmez ve geliştiriciye ait hiçbir bulut senkronizasyon sunucusu kullanılmaz. Hesap adı ve e-posta adresi yalnızca bağlı hesabı uygulama içinde göstermek için cihazda tutulur, geliştiriciye gönderilmez.</li>
+      <li><strong>Drive Yedeğinin İçeriği ve Korunması:</strong> Yedekte favoriler, izleme geçmişi, ayarlar ve eklediğiniz IPTV kaynakları (sunucu adresi, kullanıcı adı, parola, MAC adresi) bulunur. IPTV kaynakları <code>AES-256-GCM</code> ile şifrelenir. Eşitleme parolası belirlemezseniz şifre çözme anahtarı da aynı yedeğe eklenir; bu durumda yedeği Google hesabınızın güvenliği korur ve aynı hesapla giriş yapmak listelerinizi geri getirmeye yeter. Ayarlardan kendi parolanızı belirlerseniz anahtar yedeğe yazılmaz ve kaynaklar yalnızca bu parolayla açılır.</li>
+      <li><strong>Trakt.tv ve Simkl (İsteğe Bağlı):</strong> Kullanıcı OAuth ile hesabını bağlarsa izleme ilerlemesi ve izleme listesi güncellemeleri ilgili platforma iletilir.</li>
+      <li><strong>TMDB ve OpenSubtitles (İsteğe Bağlı):</strong> Afiş/açıklama veya altyazı eşleştirmesi istendiğinde içerik başlığı veya dosya özeti HTTPS üzerinden ilgili servise sorgulanır.</li>
+      <li><strong>Dosya Seçimi, Kamera ve Mikrofon:</strong> Yerel M3U ve altyazı seçimi geniş galeri izni (<code>READ_MEDIA_VIDEO</code> kullanılmaz) olmadan Android Sistem Dosya Seçicisi (SAF <code>GetContent</code>) ile yapılır. <code>CAMERA</code> yalnızca anlık QR kod taramada cihaz içinde kullanılır; <code>RECORD_AUDIO</code> yalnızca kullanıcı sesli arama düğmesine bastığında sistem konuşma tanıma servisine sorgu iletmek için kullanılır.</li>
+      <li><strong>Google Cast ve DLNA:</strong> Kullanıcı yerel ağdaki bir alıcıya yayın aktardığında akış adresi ve başlık bilgisi seçilen yerel cihaza iletilir.</li>
+    </ul>
+
+    <h2>3. Verilerin İşlenme Amaçları</h2>
+    <ul>
+      <li><strong>Uygulama İşlevselliği:</strong> Kullanıcının eklediği medya kaynaklarını oynatmak, EPG zaman çizelgesini sunmak, çevrimdışı indirmeleri ve profil/ebeveyn kontrollerini yönetmek.</li>
+      <li><strong>Analitik ve Kararlılık:</strong> Çökme (crash), donma (ANR) ve oynatma hatalarını tespit edip düzeltmek.</li>
+      <li><strong>Güvenlik:</strong> Kimlik bilgilerini donanımsal anahtarlıkta şifrelemek ve yedekleme bütünlüğünü doğrulamak.</li>
+      <li><strong>Kullanıcı İstekli Eşitleme:</strong> Yalnızca kullanıcının açıkça bağladığı üçüncü taraf hesaplarla senkronizasyon sağlamak.</li>
+    </ul>
+    <p>Verileriniz hiçbir koşulda <strong>satılmaz</strong> ve üçüncü taraf reklam hedeflemesi için <strong>paylaşılmaz</strong>.</p>
+
+    <h2>4. Veri Güvenliği ve Saklama</h2>
+    <ul>
+      <li><strong>Android Keystore Şifreleme:</strong> Hassas kimlik bilgileri cihaz üzerinde <code>AES-256-GCM</code> ile korunur.</li>
+      <li><strong>Ağ Güvenliği:</strong> TMDB, Trakt, Simkl, OpenSubtitles, Google API'leri ve DoH sağlayıcıları <code>network_security_config</code> ile zorunlu <strong>HTTPS/TLS</strong> kullanır.</li>
+      <li><strong>Şifreli Yedekleme:</strong> Otomatik işletim sistemi bulut yedeği kapalıdır (<code>android:allowBackup="false"</code>). Dışa aktarılan <code>.iptvbackup</code> dosyaları <code>AES-256-GCM</code> ve <code>PBKDF2-HMAC-SHA256</code> (100.000 iterasyon) ile şifrelenir.</li>
+      <li><strong>Log Maskeleme:</strong> Tanılama günlüklerinde parola, token, MAC adresi ve hassas URL parametreleri maskelenir.</li>
+    </ul>
+
+    <h2 id="veri-silme">5. Veri Silme ve Hesap Kontrolleri</h2>
+    <ul>
+      <li><strong>Cihaz İçi Tüm Verileri Silme:</strong> Uygulama içinden <strong>Ayarlar → Güvenlik → Tüm Hassas Verileri Sıfırla</strong> seçeneğiyle veya Android sistem ayarlarından <strong>Uygulamalar → Elite Horizon IPTV → Depolama → Verileri Temizle</strong> adımıyla (ya da uygulamayı kaldırarak) tüm yerel veritabanı, şifreli kimlik bilgileri, profiller ve geçmiş kalıcı olarak silinir.</li>
+      <li><strong>Google Drive Uygulama Yedeğini Silme:</strong> Google Drive eşitlemesi bağlandıysa uygulama içinden <strong>Ayarlar → Google Drive Bulut Eşitleme → Uygulama Bulut Yedeğini Sil</strong> seçeneğiyle (yerel verilerinize ve kişisel Drive dosyalarınıza dokunmadan) yalnızca <code>appDataFolder</code> yedeklerini silebilir, <strong>Google Hesabı Bağlantısını Kes</strong> ile oturumu ayırabilir veya Google Drive ayarlarınızdan (<em>Ayarlar → Uygulamaları Yönet → Elite Horizon IPTV → Gizli uygulama verilerini sil</em>) kaldırabilirsiniz.</li>
+      <li><strong>Üçüncü Taraf Bağlantıları:</strong> Trakt ve Simkl erişim yetkileri uygulama içinden veya ilgili platformların hesap güvenliği sayfalarından istediğiniz an iptal edilebilir.</li>
+      <li><strong>Geliştirici Sunucusunda Hesap Bulunmaması:</strong> Elite Horizon IPTV geliştiriciye ait sunucularda kullanıcı hesabı oluşturmaz ve kullanıcı veritabanı barındırmaz. Gizlilik haklarınızla ilgili her türlü talep için <strong>ufukacikel@gmail.com</strong> adresine başvurabilirsiniz.</li>
+    </ul>
+
+    <h2>6. Çocukların Gizliliği</h2>
+    <p>
+      Elite Horizon IPTV 18 yaş ve üzeri genel/yetişkin kullanıcı kitlesine yönelik bir medya oynatıcı aracıdır; çocuklara yönelik tasarlanmamıştır.
+      Uygulamadaki yerel <strong>Çocuk Modu</strong> ve <strong>Ebeveyn PIN</strong> özellikleri yalnızca yetişkin cihaz sahibinin hane içi erişimi sınırlandırmasına yardımcı olmak içindir.
+    </p>
+
+    <h2>7. Kullanıcı Hakları ve İletişim</h2>
+    <p>
+      6698 sayılı KVKK, AB GDPR ve yürürlükteki veri koruma mevzuatı kapsamındaki bilgi alma, düzeltme, silme ve itiraz haklarınız için
+      <strong>ufukacikel@gmail.com</strong> adresinden veri sorumlusu (<strong>Horizon Desing Software</strong>) ile iletişime geçebilirsiniz.
+    </p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="bbb" group-title="Open movies",Big Buck Bunny (CC BY 3.0, Blender Foundation)
+https://storage.googleapis.com/shaka-demo-assets/bbb-dark-truths-hls/hls.m3u8
+#EXTINF:-1 tvg-id="tos" group-title="Open movies",Tears of Steel (CC BY 3.0, Blender Foundation)
+https://storage.googleapis.com/shaka-demo-assets/tos/hls.m3u8

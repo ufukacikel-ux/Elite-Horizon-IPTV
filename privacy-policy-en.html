@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex,follow">
+  <title>Privacy Policy — Elite Horizon IPTV</title>
+  <style>
+    :root {
+      --bg: #070d18;
+      --card: #101827;
+      --border: #1e3352;
+      --accent: #00e5ff;
+      --text: #eef4ff;
+      --muted: #9db4d0;
+      --warn-bg: #2b1d0e;
+      --warn-border: #f5a623;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      padding: 32px 16px 64px;
+    }
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 32px;
+    }
+    .lang-switch {
+      display: flex;
+      justify-content: flex-end;
+      gap: 12px;
+      margin-bottom: 16px;
+      font-size: 0.9rem;
+    }
+    .lang-switch a {
+      color: var(--accent);
+      text-decoration: none;
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      border-radius: 999px;
+    }
+    h1 { font-size: 1.9rem; margin-top: 0; color: #ffffff; }
+    h2 {
+      font-size: 1.28rem;
+      margin-top: 30px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+      color: var(--accent);
+    }
+    h3 { font-size: 1.05rem; margin-top: 20px; color: #ffffff; }
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    code {
+      background: rgba(0, 229, 255, 0.1);
+      color: var(--accent);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      margin: 20px 0;
+      font-size: 0.93rem;
+    }
+    @media print {
+      body { background: #fff; color: #111; padding: 0; }
+      .container { border: none; background: #fff; padding: 0; }
+      h1, h2, h3, strong { color: #000; }
+      p, li { color: #222; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <nav class="lang-switch" aria-label="Language Switcher">
+      <a href="privacy-policy-tr.html">Türkçe</a>
+      <a href="privacy-policy-en.html"><strong>English</strong></a>
+    </nav>
+
+    <h1>Privacy Policy — Elite Horizon IPTV</h1>
+
+    <section class="meta-grid" aria-label="Document Metadata">
+      <div><strong>Application:</strong> Elite Horizon IPTV (<code>com.aistudio.elitehorizon.iptvkzm</code>)</div>
+      <div><strong>Version Scope:</strong> v52.0 and later</div>
+      <div><strong>Data Controller / Developer:</strong> Horizon Desing Software</div>
+      <div><strong>Contact Email:</strong> ufukacikel@gmail.com</div>
+      <div><strong>Effective / Last Updated:</strong> December 27, 2026</div>
+    </section>
+
+    <h2>1. Scope and Bring-Your-Own-Content (BYO) Model</h2>
+    <p>
+      <strong>Elite Horizon IPTV</strong> is a media player application that enables users to organize and play their own legally obtained IPTV playlists
+      (<strong>Xtream Codes API</strong>, <strong>M3U / M3U8</strong>, and <strong>Stalker Portal</strong>) across Android phones, tablets,
+      Android TV, and Android Auto (audio-only).
+    </p>
+    <p>
+      Elite Horizon IPTV <strong>does not provide, host, distribute, or sell any TV channels, movies, series, media streams, or subscriptions</strong>.
+      Playlists and provider credentials configured by the user are never transmitted to developer-operated servers as media catalogs.
+    </p>
+
+    <h2>2. Data We Process and Sources</h2>
+
+    <h3>2.1. Data Stored Locally on Your Device by Default</h3>
+    <ul>
+      <li><strong>IPTV Provider Credentials:</strong> Server URLs, Xtream usernames/passwords, Stalker MAC addresses, and provider tokens added by you (encrypted on-device via Android Keystore AES-256-GCM).</li>
+      <li><strong>Profiles &amp; Parental Controls:</strong> User profiles, Kids Mode preferences, daily screen-time limits, and versioned <code>PBKDF2-HMAC-SHA256</code> PIN hashes with cryptographic salts. Plaintext PINs are never stored.</li>
+      <li><strong>Playback &amp; App Preferences:</strong> Favorites, watch history, resume playback positions, search history, scheduled EPG broadcast reminders, offline VOD files saved in app-specific storage, and UI/player settings.</li>
+    </ul>
+
+    <h3>2.2. Automatically Processed Stability &amp; Diagnostic Telemetry</h3>
+    <p>In production (Release) builds, Google Firebase services are used strictly for crash reporting and app stability diagnostics:</p>
+    <ul>
+      <li><strong>Firebase Crashlytics:</strong> Processes crash stack traces, exception types, device manufacturer/model, Android OS version, API level, free/total RAM metrics, and a Crashlytics Installation UUID when a crash or critical error occurs.</li>
+      <li><strong>Firebase Analytics:</strong> Processes screen transitions and basic non-content feature interactions (such as entering Picture-in-Picture mode or voice search query character length) associated with a Firebase App Instance ID.</li>
+      <li><strong>No Advertising ID:</strong> The app displays no ads. In Google Play builds, <code>AD_ID</code> and <code>ACCESS_ADSERVICES_*</code> permissions are removed from the merged AndroidManifest.</li>
+    </ul>
+
+    <h3>2.3. Optional Features &amp; User-Connected Third-Party Services</h3>
+    <ul>
+      <li><strong>User-Configured IPTV Servers:</strong> Stream playback, catalog sync, and EPG downloads connect directly between your device and the IPTV server URLs you configure.</li>
+      <li><strong>Google Drive Cloud Sync (Strictly Optional):</strong> If you choose to connect your Google account, OAuth 2.0 requests only the minimal <code>https://www.googleapis.com/auth/drive.appdata</code> scope to store app backups exclusively inside your <strong>own private Google Drive <code>appDataFolder</code></strong>. Your personal Google Drive files are never accessed, and no developer-operated cloud sync server is used. Your account name and email address are kept on the device only to show which account is connected and are not sent to the developer.</li>
+      <li><strong>What the Drive Backup Contains and How It Is Protected:</strong> The backup contains favorites, watch history, settings, and the IPTV sources you added (server address, username, password, MAC address). IPTV sources are encrypted with <code>AES-256-GCM</code>. If you do not set a sync passphrase, the decryption key is stored in the same backup; the backup is then protected by the security of your Google account, and signing in with that account is enough to restore your lists. If you set your own passphrase in settings, the key is not written to the backup and the sources can only be opened with that passphrase.</li>
+      <li><strong>Trakt.tv &amp; Simkl (Optional):</strong> If you connect Trakt or Simkl via OAuth, watch progress and watchlist updates are sent to that platform.</li>
+      <li><strong>TMDB &amp; OpenSubtitles (Optional):</strong> When metadata enrichment or subtitle lookup is requested, media titles or file hashes are queried over HTTPS.</li>
+      <li><strong>File Picker, Camera &amp; Microphone:</strong> Local M3U and subtitle files are opened via the zero-permission Android Storage Access Framework picker (SAF <code>GetContent</code>; broad <code>READ_MEDIA_VIDEO</code> gallery permission is not used). <code>CAMERA</code> is used strictly on-device when scanning QR codes; <code>RECORD_AUDIO</code> is used only when pressing Voice Search to pass speech to the system recognizer.</li>
+      <li><strong>Google Cast &amp; DLNA:</strong> When casting to a local receiver on your network, the selected stream URL and title metadata are transmitted to that device.</li>
+    </ul>
+
+    <h2>3. Purposes of Processing</h2>
+    <ul>
+      <li><strong>App Functionality:</strong> Playing user-provided streams, rendering EPG schedules, managing offline VOD downloads, and enforcing profile isolation and parental controls.</li>
+      <li><strong>Analytics &amp; Stability:</strong> Identifying and fixing crashes, ANRs, and playback errors across mobile, tablet, and TV devices.</li>
+      <li><strong>Security:</strong> Encrypting credentials in hardware-backed Android Keystore and verifying backup integrity.</li>
+      <li><strong>User-Initiated Sync:</strong> Synchronizing state only with external accounts explicitly linked by the user.</li>
+    </ul>
+    <p>We <strong>do not sell</strong> user data and <strong>do not share</strong> data for third-party advertising.</p>
+
+    <h2>4. Data Security and Retention</h2>
+    <ul>
+      <li><strong>Android Keystore Encryption:</strong> Sensitive credentials and tokens are encrypted on-device with <code>AES-256-GCM</code>.</li>
+      <li><strong>Transport Security:</strong> Static third-party APIs (TMDB, Trakt, Simkl, OpenSubtitles, Google APIs, and DoH resolvers) enforce <strong>HTTPS/TLS</strong> via Android <code>network_security_config</code>.</li>
+      <li><strong>Encrypted Backups:</strong> Automatic OS cloud backup is disabled (<code>android:allowBackup="false"</code>). User-exported <code>.iptvbackup</code> files are encrypted with <code>AES-256-GCM</code> and passphrase-derived <code>PBKDF2-HMAC-SHA256</code> (100,000 iterations).</li>
+      <li><strong>Log Redaction:</strong> Passwords, tokens, MAC addresses, and sensitive URL query parameters are automatically redacted from diagnostic logs.</li>
+    </ul>
+
+    <h2 id="data-deletion">5. Data Deletion and Account Controls</h2>
+    <ul>
+      <li><strong>Deleting All On-Device Data:</strong> You can permanently erase all local databases, encrypted credentials, profiles, favorites, and watch history at any time via <strong>Settings → Security → Wipe All Sensitive Data</strong> inside the app, or via <strong>Android Settings → Apps → Elite Horizon IPTV → Storage → Clear Data</strong> (or by uninstalling the app).</li>
+      <li><strong>Deleting Google Drive App Backups:</strong> If you connected Google Drive sync, you can delete all app backups inside <code>appDataFolder</code> directly in-app via <strong>Settings → Google Drive Cloud Sync → Delete App Cloud Backup</strong> (without deleting local data or personal Drive files), disconnect via <strong>Disconnect Google Account</strong>, or remove hidden app data from Google Drive (<em>Settings → Manage Apps → Elite Horizon IPTV → Delete hidden app data</em>).</li>
+      <li><strong>Revoking Third-Party Integrations:</strong> Trakt and Simkl OAuth tokens can be disconnected in-app and revoked from your Trakt or Simkl account security settings.</li>
+      <li><strong>No Developer-Hosted User Accounts:</strong> Elite Horizon IPTV does not create user accounts or store user sync databases on developer-operated servers. For any privacy inquiries, contact <strong>ufukacikel@gmail.com</strong>.</li>
+    </ul>
+
+    <h2>6. Children's Privacy</h2>
+    <p>
+      Elite Horizon IPTV is a general-audience / adult (18+) media player utility and is not directed to children.
+      Optional local <strong>Kids Mode</strong> and <strong>Parental PIN</strong> controls are provided solely to assist adult device owners in restricting playback on their household devices.
+    </p>
+
+    <h2>7. Your Privacy Rights and Contact</h2>
+    <p>
+      Depending on your jurisdiction (including GDPR, KVKK, and applicable regional privacy laws), you may request access, correction, deletion, or restriction of processing by contacting the data controller
+      (<strong>Horizon Desing Software</strong>) at <strong>ufukacikel@gmail.com</strong>.
+    </p>
+  </main>
+</body>
+</html>

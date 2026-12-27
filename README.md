@@ -1,0 +1,7 @@
+# Elite Horizon IPTV
+
+Uygulamanın Google Play kaydında kullanılan herkese açık sayfalar. Bu depoda uygulama kodu bulunmaz.
+
+- [Gizlilik Politikası (Türkçe)](gizlilik-politikasi.md)
+- [Privacy Policy (English)](privacy-policy.md)
+- [Test çalma listesi](test-listesi.m3u): Google Play inceleme ekibi için, yalnızca açık lisanslı Blender filmleri.
