@@ -10,3 +10,4 @@ Uygulamanın Google Play kaydında kullanılan herkese açık sayfalar. Bu depod
 
 - [Arka planda oynatma / Background playback](videolar/arka-plan-oynatma.mp4)
 - [İndirme / Download](videolar/indirme.mp4)
+- [Yayın kaydetme ve indirme / Recording and download](videolar/kayit-ve-indirme.mp4)
